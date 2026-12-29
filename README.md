@@ -29,7 +29,7 @@ Official signed Android APKs and [Obtainium](https://github.com/ImranR98/Obtaini
 | **Package ID** | `ai.madvincent.goread` |
 | **System Requirement** | Android 8.0+ |
 | **Latest Version** | `v1.1` |
-| **APK SHA-256 (`v1.1`)** | `5a758d01983d23ac1e52eca42af0d55be0911775b46ff98ee4ff22d692d058ab` |
+| **APK SHA-256 (`v1.1`)** | `9f31f1f8c83ff13894dd811ae59111eb79e47b4a5d40c798ff8b42d1e1277db8` |
 | **Signing Cert SHA-256** | `09:0F:91:04:6F:09:F9:B0:A5:22:14:DB:6C:F9:1F:4A:4D:42:5F:4D:09:43:D7:84:26:51:3D:72:2B:B9:F9:6B` |
 
 ```sh
